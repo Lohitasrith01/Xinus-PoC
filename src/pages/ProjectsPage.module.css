@@ -1,0 +1,10 @@
+.projectsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
+  gap: 24px;
+}
+
+.heroWrap {
+  aspect-ratio: 16 / 9;
+  min-height: min(38vh, 420px);
+}
